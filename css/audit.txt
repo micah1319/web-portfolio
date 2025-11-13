@@ -1,0 +1,43 @@
+Week 4 – Design & Accessibility Audit
+===================================
+Name: Micah Schweinsberg
+Repo: web-portfolio
+Live URL: https://micah1319.github.io/web-portfolio/
+
+DESIGN & USABILITY AUDIT
+-----------------------
+Navigation Review:
+✓ Menu is clearly visible on all pages
+✓ Consistent placement in header
+✓ Links are easily identifiable
+
+Visual Hierarchy:
+✓ H1 headings properly emphasized
+✓ H2/H3 properly scaled
+✓ Clear content structure maintained
+
+Readability:
+✓ Font size meets minimum 16px requirement
+✓ Adequate contrast ratios
+✓ Text remains legible across sections
+
+ACCESSIBILITY AUDIT
+------------------
+Image Compliance:
+✓ All images include alt attributes
+✓ Content images have descriptive alt text
+✓ Decorative images use empty alt=""
+
+Form Elements:
+✓ Labels properly associated with inputs
+✓ Form fields use matching for/id attributes
+✓ Contact form fully accessible
+
+Additional Checks:
+✓ Keyboard navigation functions properly
+✓ Link text is descriptive and meaningful
+✓ Heading hierarchy maintained (no skipped levels)
+✓ Focus indicators visible
+
+Status: PASSED
+=============
